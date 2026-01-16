@@ -25,7 +25,7 @@ export default function Navigation() {
     { id: 'solutions', label: t('nav.solutions', language), href: '/solutions' },
     { id: 'what', label: t('nav.what', language), href: '/building' },
     { id: 'governance', label: t('nav.governance', language), href: '/governance' },
-    { id: 'participate', label: t('nav.participate', language), href: '/' }
+    { id: 'participate', label: t('nav.participate', language), href: '/participation' }
   ];
 
   const languages = [

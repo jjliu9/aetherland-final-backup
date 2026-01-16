@@ -27,9 +27,9 @@ export default function About() {
             transition={{ duration: 0.6 }}
             className="mb-12"
           >
-            <span className="text-[#7a8599] text-sm tracking-widest uppercase">ABOUT</span>
+            <span className="text-[#7a8599] text-sm tracking-widest uppercase">{t('about.hero.tag', language)}</span>
             <h1 className="text-5xl md:text-6xl font-light mt-4 leading-tight">
-              Corporate Structure & Strategic Roles
+              {t('about.hero.title', language)}
             </h1>
           </motion.div>
         </div>
@@ -42,7 +42,7 @@ export default function About() {
             {...fadeInUp}
             className="text-[#7a8599] text-sm tracking-widest uppercase mb-12"
           >
-            Corporate Structure
+            {t('about.structure.tag', language)}
           </motion.h2>
 
           {/* AETHERLAND JAPAN */}
@@ -55,33 +55,32 @@ export default function About() {
                 <span className="text-[#c9a962] text-lg">🏢</span>
               </div>
               <div>
-                <h3 className="text-2xl font-light mb-2">AETHERLAND JAPAN</h3>
-                <p className="text-[#7a8599] text-sm">Holding & Governance Company</p>
+                <h3 className="text-2xl font-light mb-2">{t('about.structure.aetherland.title', language)}</h3>
+                <p className="text-[#7a8599] text-sm">{t('about.structure.aetherland.subtitle', language)}</p>
               </div>
             </div>
 
             <p className="text-[#a0aab8] mb-8 leading-relaxed">
-              AETHERLAND is the holding and governance core. We focus on system-level coordination, defining standards for AI-driven unmanned operations, and acting as the primary interface with regulators.
+              {t('about.structure.aetherland.desc', language)}
             </p>
 
             <div className="grid md:grid-cols-2 gap-12">
               <div>
-                <h4 className="text-[#c9a962] text-sm tracking-widest uppercase mb-4">Address</h4>
-                <p className="text-[#7a8599] text-sm mb-2">〒102-0074</p>
-                <p className="text-[#7a8599] text-sm mb-4">東京都千代田区九段南2-4-12</p>
-                <p className="text-[#7a8599] text-sm mb-4">アビスタ九段ビル7階</p>
+                <h4 className="text-[#c9a962] text-sm tracking-widest uppercase mb-4">{t('about.structure.aetherland.addressTitle', language)}</h4>
+                <p className="text-[#7a8599] text-sm mb-2">{t('about.structure.aetherland.address1', language)}</p>
+                <p className="text-[#7a8599] text-sm mb-4">{t('about.structure.aetherland.address2', language)}</p>
+                <p className="text-[#7a8599] text-sm mb-4">{t('about.structure.aetherland.address3', language)}</p>
                 <p className="text-[#7a8599] text-sm">
-                  Abista Kudan Building 7F, 2-4-12 Kudan-minami,<br />
-                  Chiyoda-ku, Tokyo 102-0074, Japan
+                  {t('about.structure.aetherland.addressFull', language)}
                 </p>
               </div>
 
               <div>
-                <h4 className="text-[#c9a962] text-sm tracking-widest uppercase mb-4">Business Activities</h4>
+                <h4 className="text-[#c9a962] text-sm tracking-widest uppercase mb-4">{t('about.structure.aetherland.activitiesTitle', language)}</h4>
                 <ul className="space-y-2 text-[#7a8599] text-sm">
-                  <li>• System governance & standards</li>
-                  <li>• Regulatory interface</li>
-                  <li>• Subsidiary oversight</li>
+                  <li>• {t('about.structure.aetherland.activity1', language)}</li>
+                  <li>• {t('about.structure.aetherland.activity2', language)}</li>
+                  <li>• {t('about.structure.aetherland.activity3', language)}</li>
                 </ul>
               </div>
             </div>
@@ -97,32 +96,32 @@ export default function About() {
                 <span className="text-[#c9a962] text-lg">⚙️</span>
               </div>
               <div>
-                <h3 className="text-2xl font-light mb-2">HOLLYWAY</h3>
-                <p className="text-[#7a8599] text-sm">Industrial Execution Arm</p>
+                <h3 className="text-2xl font-light mb-2">{t('about.structure.hollyway.title', language)}</h3>
+                <p className="text-[#7a8599] text-sm">{t('about.structure.hollyway.subtitle', language)}</p>
               </div>
             </div>
 
             <p className="text-[#a0aab8] mb-8 leading-relaxed">
-              HOLLYWAY is the industrial execution arm. We transform AI governance requirements into manufacturable, reliable, and scalable physical systems through our unmanned reference factory and OEM/ODM enablement.
+              {t('about.structure.hollyway.desc', language)}
             </p>
 
             <div className="grid md:grid-cols-2 gap-12">
               <div>
-                <h4 className="text-[#c9a962] text-sm tracking-widest uppercase mb-4">Focus Area</h4>
+                <h4 className="text-[#c9a962] text-sm tracking-widest uppercase mb-4">{t('about.structure.hollyway.focusTitle', language)}</h4>
                 <ul className="space-y-2 text-[#7a8599] text-sm">
-                  <li>• AI-Powered Drones</li>
-                  <li>• Weather-Resistant Design</li>
-                  <li>• Professional Manufacturing</li>
+                  <li>• {t('about.structure.hollyway.focus1', language)}</li>
+                  <li>• {t('about.structure.hollyway.focus2', language)}</li>
+                  <li>• {t('about.structure.hollyway.focus3', language)}</li>
                 </ul>
               </div>
 
               <div>
-                <h4 className="text-[#c9a962] text-sm tracking-widest uppercase mb-4">Core Positioning</h4>
+                <h4 className="text-[#c9a962] text-sm tracking-widest uppercase mb-4">{t('about.structure.hollyway.positionTitle', language)}</h4>
                 <p className="text-[#7a8599] text-sm italic mb-4">
-                  "AETHERLAND develops markets through governance and trust. HOLLYWAY develops industries through manufacturing and execution."
+                  {t('about.structure.hollyway.quote', language)}
                 </p>
                 <p className="text-[#7a8599] text-sm">
-                  Production capacity is intentionally capped. Scalability is achieved through governance and partnerships, not factory expansion.
+                  {t('about.structure.hollyway.note', language)}
                 </p>
               </div>
             </div>
@@ -137,24 +136,24 @@ export default function About() {
             {...fadeInUp}
             className="text-[#7a8599] text-sm tracking-widest uppercase mb-12"
           >
-            Core Values
+            {t('about.values.tag', language)}
           </motion.h2>
 
-          <p className="text-[#7a8599] text-sm tracking-widest uppercase mb-12">What guides our work.</p>
+          <p className="text-[#7a8599] text-sm tracking-widest uppercase mb-12">{t('about.values.subtitle', language)}</p>
 
           <div className="grid md:grid-cols-3 gap-8">
             {[
               {
-                title: 'Responsibility First',
-                description: 'Every technical decision is an ethical decision. We build with constraints, not despite them.'
+                title: t('about.values.v1.title', language),
+                description: t('about.values.v1.desc', language)
               },
               {
-                title: 'Long-Term Thinking',
-                description: 'We optimize for decades, not quarters. Infrastructure must outlast its creators.'
+                title: t('about.values.v2.title', language),
+                description: t('about.values.v2.desc', language)
               },
               {
-                title: 'Institutional Integration',
-                description: 'Systems designed to work within society\'s governance structures, not around them.'
+                title: t('about.values.v3.title', language),
+                description: t('about.values.v3.desc', language)
               }
             ].map((value, idx) => (
               <motion.div
@@ -178,10 +177,9 @@ export default function About() {
             {...fadeInUp}
             className="mb-8"
           >
-            <h2 className="text-4xl font-light mb-6">Ready to explore partnerships?</h2>
+            <h2 className="text-4xl font-light mb-6">{t('about.cta.title', language)}</h2>
             <p className="text-[#7a8599] mb-8">
-              AETHERLAND JAPAN<br />
-              Autonomous drone systems for disaster response and social resilience. Built with HOLLYWAY hardware, operated by AETHERLAND JAPAN AI.
+              {t('about.cta.desc', language)}
             </p>
           </motion.div>
 
@@ -189,7 +187,7 @@ export default function About() {
             {...fadeInUp}
             className="px-8 py-4 border-2 border-[#c9a962] text-[#c9a962] hover:bg-[#c9a962] hover:text-[#0a0f1c] transition-all duration-300 font-light tracking-wide flex items-center gap-2 mx-auto"
           >
-            Learn More <ArrowRight className="w-4 h-4" />
+            {t('about.cta.button', language)} <ArrowRight className="w-4 h-4" />
           </motion.button>
         </div>
       </section>
@@ -199,35 +197,33 @@ export default function About() {
         <div className="max-w-6xl mx-auto">
           <div className="grid md:grid-cols-3 gap-12 mb-12">
             <div>
-              <h4 className="text-[#c9a962] text-sm tracking-widest uppercase mb-4">Navigate</h4>
+              <h4 className="text-[#c9a962] text-sm tracking-widest uppercase mb-4">{t('nav.about', language)}</h4>
               <ul className="space-y-2 text-[#7a8599] text-sm">
-                <li><a href="/about" className="hover:text-[#c9a962] transition-colors">About</a></li>
-                <li><a href="/" className="hover:text-[#c9a962] transition-colors">2026 Tour</a></li>
-                <li><a href="/solutions" className="hover:text-[#c9a962] transition-colors">Solutions</a></li>
-                <li><a href="/" className="hover:text-[#c9a962] transition-colors">What</a></li>
+                <li><a href="/about" className="hover:text-[#c9a962] transition-colors">{t('nav.about', language)}</a></li>
+                <li><a href="/global-tour" className="hover:text-[#c9a962] transition-colors">{t('nav.tour', language)}</a></li>
+                <li><a href="/solutions" className="hover:text-[#c9a962] transition-colors">{t('nav.solutions', language)}</a></li>
+                <li><a href="/building" className="hover:text-[#c9a962] transition-colors">{t('nav.what', language)}</a></li>
               </ul>
             </div>
 
             <div>
-              <h4 className="text-[#c9a962] text-sm tracking-widest uppercase mb-4">Engage</h4>
+              <h4 className="text-[#c9a962] text-sm tracking-widest uppercase mb-4">{t('nav.governance', language)}</h4>
               <ul className="space-y-2 text-[#7a8599] text-sm">
-                <li><a href="/governance" className="hover:text-[#c9a962] transition-colors">Governance</a></li>
-                <li><a href="/" className="hover:text-[#c9a962] transition-colors">Participation</a></li>
-                <li><a href="/" className="hover:text-[#c9a962] transition-colors">Participate →</a></li>
+                <li><a href="/governance" className="hover:text-[#c9a962] transition-colors">{t('nav.governance', language)}</a></li>
+                <li><a href="/participation" className="hover:text-[#c9a962] transition-colors">{t('nav.participation', language)}</a></li>
+                <li><a href="/participate" className="hover:text-[#c9a962] transition-colors">{t('nav.participate', language)} →</a></li>
               </ul>
             </div>
 
             <div>
               <p className="text-[#7a8599] text-sm">
-                〒102-0074<br />
-                東京都千代田区九段南2-4-12<br />
-                アビスタ九段ビル7階
+                {t('home.address', language)}
               </p>
             </div>
           </div>
 
           <div className="border-t border-[#1e2738] pt-8 text-center text-[#7a8599] text-sm">
-            <p>© 2026 AETHERLAND. Building for decades.</p>
+            <p>{t('home.copyright', language)}</p>
           </div>
         </div>
       </footer>
